@@ -1,0 +1,103 @@
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard h1 {
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.metric-card {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.metric-card h3 {
+  margin: 0 0 15px 0;
+  color: #7f8c8d;
+  font-size: 14px;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+.metric-value {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+  color: #2c3e50;
+}
+
+.metric-value.warning {
+  color: #e74c3c;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+}
+
+.sellers-list,
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.seller-item,
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.seller-item:last-child,
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.name {
+  font-weight: 500;
+  flex-grow: 1;
+}
+
+.stock,
+.amount {
+  color: #7f8c8d;
+}
+
+.stock {
+  margin-left: 20px;
+}
+
+.order-no {
+  font-weight: 500;
+  min-width: 100px;
+}
+
+.status {
+  color: #667eea;
+  font-weight: 500;
+  margin-left: auto;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #7f8c8d;
+}
